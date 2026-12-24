@@ -9,12 +9,16 @@
   <description>Light streaming DB access.
 Code extracted from ambit:ambit-db module  http://ambit.sourceforge.net</description>
   <scm>
-    <connection>scm:git:git://github.com/vedina/modbcum.git</connection>
-    <developerConnection>scm:git:git@github.com:vedina/modbcum.git</developerConnection>
-    <url>https://vedina.@github.com/vedina/modbcum</url>
+    <connection>scm:git:https://github.com/ideaconsult/modbcum.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/ideaconsult/modbcum.git</developerConnection>
+    <url>https://github.com/ideaconsult/modbcum</url>
     <tag>HEAD</tag>
   </scm>
-  <url>https://github.com/vedina/modbcum</url>
+  <ciManagement>
+    <system>GitHub Actions</system>
+    <url>https://github.com/ideaconsult/modbcum/actions</url>
+  </ciManagement>
+  <url>https://github.com/ideaconsult/modbcum</url>
   <properties>
     <junit.version>4.8.1</junit.version>
     <dbunit.version>2.6.0</dbunit.version>
@@ -23,7 +27,7 @@ Code extracted from ambit:ambit-db module  http://ambit.sourceforge.net</descrip
   </properties>
   <issueManagement>
     <system>GitHub</system>
-    <url>https://github.com/vedina/modbcum/issues</url>
+    <url>https://github.com/ideaconsult/modbcum/issues</url>
   </issueManagement>
   <dependencies>
     <dependency>
